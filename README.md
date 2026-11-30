@@ -30,7 +30,7 @@ jeka project: runJar run.programArgs="" run.jvmOptions=""
 
 Generate the IntelliJ module file:
 ```shell
-jeka intellij: iml
+jeka intellij: sync
 ```
 
 ### Docker JVM
